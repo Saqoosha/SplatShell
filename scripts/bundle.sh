@@ -13,7 +13,7 @@ set -euo pipefail
 # a pull request. Bumping it by hand: its own commit, and rerun the --bench
 # checks in AGENTS.md. The line format is read by that script.
 SUPERSPLAT_REPO="https://github.com/playcanvas/supersplat.git"
-SUPERSPLAT_COMMIT="c061d0d6a56c730487f90e7683eee09422864e56"
+SUPERSPLAT_COMMIT="ad944eb8aca6eb0eff8c8e9f0e1848b269761b13"
 
 root="$(cd "$(dirname "$0")/.." && pwd)"
 app="$root/build/SplatShell.app"
