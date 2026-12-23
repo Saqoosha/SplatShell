@@ -6,6 +6,44 @@
         <description>Most recent changes with links to updates.</description>
         <language>en</language>
         <item>
+            <title>0.3.0</title>
+            <pubDate>Wed, 23 Dec 2026 16:29:40 +0900</pubDate>
+            <link>https://github.com/Saqoosha/SplatShell</link>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[Updates the bundled SuperSplat from 3.7.0 to [3.10.2](https://github.com/playcanvas/supersplat/releases/tag/v3.10.2).
+
+### Features
+- Render > Render Window: preview the final image with depth of field, motion blur and tone mapping before you export. Image and video exports now use the same renderer, so they match the preview
+- Scenes with degree-4 spherical harmonics (SH band 4) can be opened and exported
+- GSAF animations can be imported, and the timeline can play several sequences at once
+- Dropping or picking several files opens a review list where you choose what to import and how
+- PLY export has a Classic 3DGS Layout option, for apps that only accept the original 3DGS column order
+- Min Splat Size in Preferences sets how small a splat can get on screen before it is hidden
+- Shift+drag the move or rotate gizmo to move only the pivot
+- Rule of Thirds overlay
+
+### Changes
+- The Appearance dialog is replaced by a strip of buttons at the top right (Centers / Rings, Markers, X-Ray). Its colors moved to Preferences
+- Selected splats are shown with a color tint by default, without markers
+- With X-Ray off, centers are shown and selected by how much of each splat is actually visible
+- Exports always include all of the scene's spherical harmonics; the SH Bands slider is gone from the export dialog
+
+### Bug Fixes
+- Nearby surfaces no longer show shard-like artifacts in scenes that have a few splats very far away
+- Splats trained with anti-aliasing no longer look too bright when small or distant
+- The timeline stops on the last frame when Loop is off
+]]></description>
+            <enclosure url="https://github.com/Saqoosha/SplatShell/releases/download/v0.3.0/SplatShell-0.3.0.dmg" length="7371093" type="application/octet-stream" sparkle:edSignature="N5wCyUa8OnJK66fZ8EZzj25NDOH89p3QjLPGjl+9w8sbMZ4VDsrjY8Ol/qvosfQuLcnxbTefukyAsT1oxPQVBQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/Saqoosha/SplatShell/releases/download/v0.3.0/SplatShell5-4.delta" sparkle:deltaFrom="4" length="739514" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="KrNHX832BTBzBV8Hg4YzzBu4l5aHxR93srQqQiqPdJk9NXEkzF7oXbP6If86KlM7F5a2EmOdqy72OZxgDl/ADw=="/>
+                <enclosure url="https://github.com/Saqoosha/SplatShell/releases/download/v0.3.0/SplatShell5-3.delta" sparkle:deltaFrom="3" length="759838" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8X26JtPtd+SArhj8KuJBxIyb2oS2iCtZbihNmuSxNMA4LestMCyKYYJqjW7mvxz9z8Su3Fleb9+WVFqjlHunBA=="/>
+                <enclosure url="https://github.com/Saqoosha/SplatShell/releases/download/v0.3.0/SplatShell5-2.delta" sparkle:deltaFrom="2" length="762442" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="DysoIM8hqNVDP7DpKlj2732Z5gSnGga4k5ErGObS74RLIsS6WAeBW+YEopD8+qsQnnT7itCER4BZX0Ou9TSyDw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.2.0</title>
             <pubDate>Wed, 11 Nov 2026 14:13:47 +0900</pubDate>
             <link>https://github.com/Saqoosha/SplatShell</link>
@@ -20,7 +58,7 @@
 ### Changes
 - The app is now MIT licensed
 ]]></description>
-            <enclosure url="https://github.com/Saqoosha/SplatShell/releases/download/v0.2.0/SplatShell-0.2.0.dmg" length="6980536" type="application/octet-stream" sparkle:edSignature="jSfflHqC6JzQZ5S90BfXhZFLIDqMR6TXTl00B/QX5xBUmOOUGKp0x7B32dMVUyFk9TdKoHdkDfgwmswwZRrGDA=="/>
+            <enclosure url="https://github.com/Saqoosha/SplatShell/releases/download/v0.3.0/SplatShell-0.2.0.dmg" length="6980536" type="application/octet-stream" sparkle:edSignature="jSfflHqC6JzQZ5S90BfXhZFLIDqMR6TXTl00B/QX5xBUmOOUGKp0x7B32dMVUyFk9TdKoHdkDfgwmswwZRrGDA=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/Saqoosha/SplatShell/releases/download/v0.2.0/SplatShell4-3.delta" sparkle:deltaFrom="3" length="34918" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Cb4ErhvhyOtoKFCKf5Ta1OgWvjpz3owIlrNrFd/Ep2qkcPyQPGl/D/AL7oUzbnBta6ZP3t7Z76pme0/y2E2wCg=="/>
                 <enclosure url="https://github.com/Saqoosha/SplatShell/releases/download/v0.2.0/SplatShell4-2.delta" sparkle:deltaFrom="2" length="36554" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="IIr+A+mGZZhOezBKUPXqN7/UIk/eD75l1DgwpLumWE8sKG/DZYRCit6V77vUBHwinpm00BwRaTZ6wk1OWc1uAw=="/>
@@ -40,34 +78,10 @@
 ### Changes
 - The app binary no longer carries search paths into the build machine's developer tools
 ]]></description>
-            <enclosure url="https://github.com/Saqoosha/SplatShell/releases/download/v0.2.0/SplatShell-0.1.1.dmg" length="6971743" type="application/octet-stream" sparkle:edSignature="vkmFqKvYOxe8mEWWpLbfklNZQ+ao7F630fAv2BJXZekCjqzXkPparrmgZwCzplLLYj0hclHQOUX3WcEfVNDeBw=="/>
+            <enclosure url="https://github.com/Saqoosha/SplatShell/releases/download/v0.3.0/SplatShell-0.1.1.dmg" length="6971743" type="application/octet-stream" sparkle:edSignature="vkmFqKvYOxe8mEWWpLbfklNZQ+ao7F630fAv2BJXZekCjqzXkPparrmgZwCzplLLYj0hclHQOUX3WcEfVNDeBw=="/>
             <sparkle:deltas>
                 <enclosure url="https://github.com/Saqoosha/SplatShell/releases/download/v0.1.1/SplatShell3-2.delta" sparkle:deltaFrom="2" length="20674" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977808" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="PKWcmBOReUM2kcY+/dB8AHQptKhwK5mvJSeDb2lsQ0tvJ0DFBVKQU2VBrabCIhCHyzjDOREvc5XjgtrXOlFlDA=="/>
             </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.1.0</title>
-            <pubDate>Wed, 11 Nov 2026 13:21:57 +0900</pubDate>
-            <link>https://github.com/Saqoosha/SplatShell</link>
-            <sparkle:version>2</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[First release. SplatShell is a native macOS app for viewing and editing 3D Gaussian Splatting scenes, built around [SuperSplat](https://github.com/playcanvas/supersplat).
-
-### Features
-- Open `.ply`, `.spz`, `.splat`, `.sog` and `.ssproj` files from File > Open or from Finder
-- Files are read from disk on demand, so scenes of tens of millions of splats open without a server or a browser tab
-- Very large scenes stay at display rate while the camera moves: the app draws SuperSplat's fast unsorted mode during motion and a sorted frame when the camera stops. The mode can be changed in SuperSplat's Preferences
-- Save and export through a standard save panel
-- Links inside SuperSplat open in your default browser
-- Automatic updates with Sparkle (Check for Updates… in the app menu)
-
-### Known limitations
-- SuperSplat builds an exported file in memory before saving it, so an uncompressed export of a very large scene may not fit
-- Z-up scenes open lying on their side; set the rotation in SuperSplat's Transform panel
-]]></description>
-            <enclosure url="https://github.com/Saqoosha/SplatShell/releases/download/v0.2.0/SplatShell-0.1.0.dmg" length="6968936" type="application/octet-stream" sparkle:edSignature="tFjX5ZdONypGsR4jJm5SEYOeJAYCFni71Wn+o1l1l2h6J2pqEljWsy+cvHJmQYTqExyBNPXrNSB3g5/NcREOCA=="/>
         </item>
     </channel>
 </rss>
