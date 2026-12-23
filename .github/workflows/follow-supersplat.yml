@@ -6,6 +6,9 @@ name: Follow SuperSplat releases
 # The build runs SuperSplat's code and its npm dependencies, so it gets no
 # token and no stored git credentials. Only the propose job can write, and it
 # runs nothing from SuperSplat: it reads the build result as text.
+#
+# Only the build needs macOS. The other jobs run on Linux because macOS runners
+# are sometimes out of capacity, and a job that waits 15 minutes for one fails.
 
 on:
   schedule:
@@ -27,7 +30,7 @@ concurrency:
 
 jobs:
   check:
-    runs-on: macos-15
+    runs-on: ubuntu-latest
     permissions:
       contents: read
     outputs:
@@ -74,7 +77,7 @@ jobs:
   propose:
     needs: [check, build]
     if: always() && needs.check.outputs.propose == 'true'
-    runs-on: macos-15
+    runs-on: ubuntu-latest
     permissions:
       contents: write
       pull-requests: write

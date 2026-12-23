@@ -46,7 +46,9 @@ move_pin() {
     echo "Error: not a commit: $1" >&2
     exit 1
   fi
-  sed -i '' "s/^SUPERSPLAT_COMMIT=\"[0-9a-f]*\"$/SUPERSPLAT_COMMIT=\"$1\"/" "$BUNDLE"
+  # -i with an attached suffix is the form both BSD and GNU sed accept
+  sed -i.bak "s/^SUPERSPLAT_COMMIT=\"[0-9a-f]*\"$/SUPERSPLAT_COMMIT=\"$1\"/" "$BUNDLE"
+  rm -f "$BUNDLE.bak"
 }
 
 check() {
